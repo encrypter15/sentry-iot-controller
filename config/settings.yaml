@@ -1,0 +1,36 @@
+# Sentry Home IoT Controller 
+# Version: 1.0.0
+# Author: Cyber Sentry Solutions (cybersentrysolutions.com)
+# Date: 2026-01-01
+# Description: Central configuration for MQTT, GPIO pins, and thresholds.
+
+mqtt:
+  broker: "localhost"
+  port: 1883
+  client_id: "sentry_main_controller"
+  keepalive: 60
+  topics:
+    commands: "sentry/home/commands"
+    telemetry: "sentry/home/telemetry"
+    status: "sentry/home/status"
+
+hardware:
+  # Mapping Physical GPIO to Device Names
+  relays:
+    - name: "Living Room Light"
+      pin: 17
+      initial: "OFF"
+    - name: "Kitchen Fan"
+      pin: 27
+      initial: "OFF"
+  sensors:
+    - name: "Main Hallway Motion"
+      pin: 22
+      type: "PIR"
+    - name: "Temperature"
+      pin: 4
+      type: "DHT22"
+
+system:
+  log_level: "INFO"
+  auto_reconnect: true

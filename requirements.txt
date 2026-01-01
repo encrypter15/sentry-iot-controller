@@ -1,0 +1,11 @@
+# Sentry Home IoT Controller 
+# Version: 1.0.0
+# Author: Cyber Sentry Solutions (cybersentrysolutions.com)
+# Date: 2026-01-01
+# Description: Python dependencies for MQTT and GPIO interfacing.
+
+paho-mqtt==1.6.1
+RPi.GPIO==0.7.1
+PyYAML==6.0.1
+Adafruit-DHT==1.4.0
+flask==3.0.0
